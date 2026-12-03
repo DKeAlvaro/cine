@@ -1,17 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
-  <rect x="10" y="18" width="100" height="84" rx="12" stroke="#17191D" stroke-width="4.5"/>
-  <line x1="30" y1="18" x2="30" y2="102" stroke="#17191D" stroke-width="3.5"/>
-  <line x1="90" y1="18" x2="90" y2="102" stroke="#17191D" stroke-width="3.5"/>
-  <line x1="10" y1="39" x2="30" y2="39" stroke="#17191D" stroke-width="3.5"/>
-  <line x1="10" y1="60" x2="30" y2="60" stroke="#17191D" stroke-width="3.5"/>
-  <line x1="10" y1="81" x2="30" y2="81" stroke="#17191D" stroke-width="3.5"/>
-  <line x1="90" y1="39" x2="110" y2="39" stroke="#17191D" stroke-width="3.5"/>
-  <line x1="90" y1="60" x2="110" y2="60" stroke="#17191D" stroke-width="3.5"/>
-  <line x1="90" y1="81" x2="110" y2="81" stroke="#17191D" stroke-width="3.5"/>
-  <line x1="46" y1="46" x2="74" y2="74" stroke="#17191D" stroke-width="4.5" stroke-linecap="round"/>
-  <line x1="74" y1="46" x2="46" y2="74" stroke="#17191D" stroke-width="4.5" stroke-linecap="round"/>
-  <circle cx="46" cy="46" r="5" fill="#17191D"/>
-  <circle cx="74" cy="46" r="5" fill="#17191D"/>
-  <circle cx="46" cy="74" r="5" fill="#17191D"/>
-  <circle cx="74" cy="74" r="5" fill="#0E7A43"/>
+  <!-- Screening Room Obsidian Plate (crisp on both light and dark GitHub themes) -->
+  <rect x="2" y="2" width="116" height="116" rx="22" fill="#0B0B0E" stroke="#343442" stroke-width="2.5"/>
+  <!-- Shared Cross-Media Taste Core (intersection of 4:3 series frame and 2.39:1 cinema frame) -->
+  <rect x="38" y="50" width="30" height="34" fill="#E5392A"/>
+  <!-- 4:3 Series / Archival Frame (upper-left) -->
+  <rect x="24" y="26" width="44" height="58" rx="3" stroke="#F4F1EA" stroke-width="4.5"/>
+  <!-- 2.39:1 Widescreen Cinema Frame (lower-right) -->
+  <rect x="38" y="50" width="58" height="44" rx="3" stroke="#F4F1EA" stroke-width="4.5"/>
+  <!-- 35mm Projectionist Cue Mark (upper-right, locked to outer 72x68 bounding grid) -->
+  <circle cx="91" cy="31" r="5" fill="#E6B34B"/>
 </svg>
