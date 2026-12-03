@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cine-cli"
+version = "0.1.0"
+description = "Local cross-genre, cross-media movie & series recommender CLI powered by Letterboxd 10M + Trakt 12k + IMDb"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "scikit-learn>=1.3",
+    "pyarrow>=14.0",
+    "requests>=2.31",
+]
+
+[project.scripts]
+cine = "cine.cli:main"
+cine-mcp = "cine.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
