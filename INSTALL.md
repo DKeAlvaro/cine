@@ -2,7 +2,7 @@
 
 ## Setup
 
-1. Install the package in editable or standard mode (Python >= 3.10):
+1. Install the package (Python >= 3.10):
    ```sh
    pip install git+https://github.com/DKeAlvaro/cine.git
    ```
@@ -26,12 +26,12 @@
 Prefer calling the CLI with `--json` instead of guessing recommendations from memory:
 
 ```sh
-cine like "Parasite" "Whiplash" --cross-genre --json -n 20
+cine like "Parasite" "Whiplash" --cross-genre --json -n 40
 cine like "Severance" "Dark" --type movie --cross-genre --json -n 15
-cine like "Prisoners" "Sicario" --type series --obscurity 0.55 --json -n 15
+cine like "Prisoners" "Sicario" --type series --obscurity 0.45 --json -n 15
 ```
 
-- Always inspect `--no-meta` only when speed matters; by default `cine` enriches candidates with Cinemeta synopses, directors, writers, and countries.
+- Omit `--no-meta` by default so `cine` enriches candidates with Cinemeta synopses, directors, writers, and countries; pass `--no-meta` only when offline or when raw speed matters.
 - Use `--unlike <title...>` to steer away from movies the user disliked.
 - Use `cine rate "<title>" <score>` and `cine skip "<title>"` to keep the user's profile accurate across sessions.
 - Act as the conversational reranker on top of `cine`'s JSON output: explain the non-obvious taste bridge and filter for pacing, length, or mood.
